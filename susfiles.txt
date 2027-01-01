@@ -1,0 +1,29 @@
+%SystemRoot%\System32\drivers\VBoxGuest.sys
+%SystemRoot%\System32\drivers\VBoxMouse.sys
+%SystemRoot%\System32\drivers\vmci.sys
+%SystemRoot%\System32\drivers\vmhgfs.sys
+%SystemRoot%\System32\drivers\vioscsi.sys
+%SystemRoot%\System32\drivers\balloon.sys
+
+HKLM\SOFTWARE\VMware, Inc.\VMware Tools
+HKLM\SOFTWARE\Oracle\VirtualBox Guest Additions
+HKLM\HARDWARE\ACPI\DSDT\VBOX__
+
+VBoxService
+VBoxTray
+vmtoolsd
+vmwaretray
+xenservice
+qemu-ga
+prl_tools
+
+VBOX
+VIRTUAL
+VMWARE
+QEMU
+XEN
+BHYVE
+HYP
+PARALLELS
+KVM
+INNOTEK
