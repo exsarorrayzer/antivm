@@ -1,0 +1,258 @@
+# --- Sandbox/VM DLL'leri (GetModuleHandle, sec_sandbox_detected) ---
+SbieDll.dll
+VBoxHook.dll
+vmcheck.dll
+wpespy.dll
+
+# --- vm_listDocs (Belgeler) ---
+bitaddress.pdf                                   [Belgeler]  flag_full=7
+cover-letter-uidev.docx                          [Belgeler]  flag_full=9
+persdate.doc                                     [Belgeler]  flag_full=1
+personal.xls                                     [Belgeler]  flag_full=1
+
+# --- vm_listA (her 3 klasor) ---
+scarrer presentation.ppt                         [Masaustu|Indirilenler|Belgeler]  boyut=702976, tarih=2024.4.8, flag_full=10, flag_ad=5
+universityform.xlsx                              [Masaustu|Indirilenler|Belgeler]  boyut=84384, tarih=2024.3.25, flag_full=10, flag_ad=5
+Welcome to Cell.cell                             [Masaustu|Indirilenler|Belgeler]  boyut=19085, tarih=2022.4.4, flag_full=10, flag_ad=5
+Welcome to Show.show                             [Masaustu|Indirilenler|Belgeler]  boyut=213089, tarih=2022.4.4, flag_full=10, flag_ad=5
+Welcome to Word.hwdt                             [Masaustu|Indirilenler|Belgeler]  boyut=21810, tarih=2022.4.4, flag_full=10, flag_ad=5
+writng-center-cover-letter-and-notes.pptx        [Masaustu|Indirilenler|Belgeler]  boyut=234945, tarih=2024.4.8, flag_full=10, flag_ad=5
+
+# --- vm_listB (Masaustu/Indirilenler/Belgeler/Surucu kok) ---
+asiaip.jpg                                       [Masaustu]  boyut=21719, tarih=2023.5.26, flag_full=10, flag_ad=5
+associatesinvestment.png                         [Masaustu]  boyut=5854, tarih=2019.8.5, flag_full=10, flag_ad=5
+basiclos.jpg                                     [Masaustu]  boyut=24651, tarih=2022.5.7, flag_full=10, flag_ad=5
+facultyi.jpg                                     [Masaustu]  boyut=8048, tarih=2023.12.10, flag_full=10, flag_ad=5
+knowledgeposition.rtf                            [Masaustu]  boyut=3094, tarih=2023.1.22, flag_full=10, flag_ad=5
+nationsell.rtf                                   [Masaustu]  boyut=2966, tarih=2017.8.28, flag_full=10, flag_ad=5
+neededconnection.rtf                             [Masaustu]  boyut=2784, tarih=2020.2.7, flag_full=10, flag_ad=5
+ourlogin.jpg                                     [Masaustu]  boyut=21285, tarih=2017.2.23, flag_full=10, flag_ad=5
+regionalterm.rtf                                 [Masaustu]  boyut=3031, tarih=2022.1.2, flag_full=10, flag_ad=5
+summaryindex.jpg                                 [Masaustu]  boyut=15062, tarih=2025.5.2, flag_full=10, flag_ad=5
+wallintroduction.rtf                             [Masaustu]  boyut=2956, tarih=2023.11.29, flag_full=10, flag_ad=5
+wallkingdom.png                                  [Masaustu]  boyut=3535, tarih=2021.6.30, flag_full=10, flag_ad=5
+whothese.rtf                                     [Masaustu]  boyut=3064, tarih=2022.7.20, flag_full=10, flag_ad=5
+Camera Roll                                      [Indirilenler]  tarih=2017.9.7, flag_full=10
+cardsincluded.png                                [Indirilenler]  boyut=1916, tarih=2022.7.8, flag_full=10, flag_ad=5
+leedog.jpg                                       [Indirilenler]  boyut=22589, tarih=2018.9.17, flag_full=10, flag_ad=5
+localissue.png                                   [Indirilenler]  boyut=2744, tarih=2024.6.2, flag_full=10, flag_ad=5
+matchhead.jpg                                    [Indirilenler]  boyut=10622, tarih=2021.8.31, flag_full=10, flag_ad=5
+orderdifference.jpg                              [Indirilenler]  boyut=10441, tarih=2017.2.11, flag_full=10, flag_ad=5
+Saved Pictures                                   [Indirilenler]  tarih=2017.9.7, flag_full=10
+boboutput.rtf                                    [Belgeler]  boyut=2970, tarih=2024.1.30, flag_full=10, flag_ad=5
+communicationsprevious.rtf                       [Belgeler]  boyut=3112, tarih=2021.2.14, flag_full=10, flag_ad=5
+Database1.accdb                                  [Belgeler]  boyut=356352, tarih=2019.3.23, flag_full=10, flag_ad=5
+enginesale.rtf                                   [Belgeler]  boyut=2708, tarih=2024.12.5, flag_full=10, flag_ad=5
+goreferences.rtf                                 [Belgeler]  boyut=2954, tarih=2021.12.22, flag_full=10, flag_ad=5
+My Music                                         [Belgeler]  tarih=2022.8.24, flag_full=10
+My Pictures                                      [Belgeler]  tarih=2022.8.24, flag_full=10
+My Videos                                        [Belgeler]  tarih=2022.8.24, flag_full=10
+OneNote Notebooks                                [Belgeler]  tarih=2023.2.9, flag_full=10
+Outlook Files                                    [Belgeler]  tarih=2024.7.18, flag_full=10
+passdeath.rtf                                    [Belgeler]  boyut=2914, tarih=2023.1.10, flag_full=10, flag_ad=5
+PowerShell                                       [Belgeler]  tarih=2023.8.4, flag_full=10
+shesports.rtf                                    [Belgeler]  boyut=2789, tarih=2019.3.22, flag_full=10, flag_ad=5
+whetherrandom.rtf                                [Belgeler]  boyut=2739, tarih=2020.1.27, flag_full=10, flag_ad=5
+Documents and Settings                           [Surucu kok]  tarih=2017.9.7, flag_full=10
+Recovery                                         [Surucu kok]  tarih=2024.3.6, flag_full=10
+
+# --- vm_listCD (Masaustu/Belgeler, 2026-11-16 imzalari) ---
+AQRFEVRTGL.jpg                                   [Masaustu]  boyut=1026, tarih=2026.11.16, flag_full=10, flag_ad=10
+BQJUWOYRTO                                       [Masaustu]  tarih=2026.11.16, flag_full=10, flag_ad=10
+GNLQNHOLWB                                       [Masaustu]  tarih=2026.11.16, flag_full=10, flag_ad=10
+HMPPSXQPQV                                       [Masaustu]  tarih=2026.11.16, flag_full=10, flag_ad=10
+HMPPSXQPQV.docx                                  [Masaustu]  boyut=1026, tarih=2026.11.16, flag_full=10, flag_ad=10
+HMPPSXQPQV.pdf                                   [Masaustu]  boyut=1026, tarih=2026.11.16, flag_full=10, flag_ad=10
+HQJBRDYKDE.jpg                                   [Masaustu]  boyut=1026, tarih=2026.11.16, flag_full=10, flag_ad=10
+LFOPODGVOH                                       [Masaustu]  tarih=2026.11.16, flag_full=10, flag_ad=10
+LFOPODGVOH.docx                                  [Masaustu]  boyut=1026, tarih=2026.11.16, flag_full=10, flag_ad=10
+LHEPQPGEWF.png                                   [Masaustu]  boyut=1026, tarih=2026.11.16, flag_full=10, flag_ad=10
+LIJDSFKJZG.xlsx                                  [Masaustu]  boyut=1026, tarih=2026.11.16, flag_full=10, flag_ad=10
+NIRMEKAMZH.mp3                                   [Masaustu]  boyut=1026, tarih=2026.11.16, flag_full=10, flag_ad=10
+QFAPOWPAFG                                       [Masaustu]  tarih=2026.11.16, flag_full=10, flag_ad=10
+QFAPOWPAFG.pdf                                   [Masaustu]  boyut=1026, tarih=2026.11.16, flag_full=10, flag_ad=10
+SNIPGPPREP                                       [Masaustu]  tarih=2026.11.16, flag_full=10, flag_ad=10
+test-builder-4da304ac.exe                        [Masaustu]  boyut=114176, tarih=2026.12.16, flag_full=10, flag_ad=10
+VWDFPKGDUF.png                                   [Masaustu]  boyut=1026, tarih=2026.11.16, flag_full=10, flag_ad=10
+VWDFPKGDUF.xlsx                                  [Masaustu]  boyut=1026, tarih=2026.11.16, flag_full=10, flag_ad=10
+WSHEJMDVQC.mp3                                   [Masaustu]  boyut=1026, tarih=2026.11.16, flag_full=10, flag_ad=10
+BQJUWOYRTO                                       [Belgeler]  tarih=2026.11.16, flag_full=10, flag_ad=10
+GNLQNHOLWB                                       [Belgeler]  tarih=2026.11.16, flag_full=10, flag_ad=10
+HMPPSXQPQV                                       [Belgeler]  tarih=2026.11.16, flag_full=10, flag_ad=10
+HMPPSXQPQV.docx                                  [Belgeler]  boyut=1026, tarih=2026.11.16, flag_full=10, flag_ad=10
+HMPPSXQPQV.pdf                                   [Belgeler]  boyut=1026, tarih=2026.11.16, flag_full=10, flag_ad=10
+HQJBRDYKDE.jpg                                   [Belgeler]  boyut=1026, tarih=2026.11.16, flag_full=10, flag_ad=10
+LFOPODGVOH                                       [Belgeler]  tarih=2026.11.16, flag_full=10, flag_ad=10
+LFOPODGVOH.docx                                  [Belgeler]  boyut=1026, tarih=2026.11.16, flag_full=10, flag_ad=10
+LHEPQPGEWF.png                                   [Belgeler]  boyut=1026, tarih=2026.11.16, flag_full=10, flag_ad=10
+LIJDSFKJZG.xlsx                                  [Belgeler]  boyut=1026, tarih=2026.11.16, flag_full=10, flag_ad=10
+My Music                                         [Belgeler]  tarih=2025.3.10, flag_full=10
+My Pictures                                      [Belgeler]  tarih=2025.3.10, flag_full=10
+My Videos                                        [Belgeler]  tarih=2025.3.10, flag_full=10
+NIRMEKAMZH.mp3                                   [Belgeler]  boyut=1026, tarih=2026.11.16, flag_full=10, flag_ad=10
+Outlook Files                                    [Belgeler]  tarih=2025.9.3, flag_full=10
+QFAPOWPAFG                                       [Belgeler]  tarih=2026.11.16, flag_full=10, flag_ad=10
+QFAPOWPAFG.pdf                                   [Belgeler]  boyut=1026, tarih=2026.11.16, flag_full=10, flag_ad=10
+SNIPGPPREP                                       [Belgeler]  tarih=2026.11.16, flag_full=10, flag_ad=10
+VWDFPKGDUF.png                                   [Belgeler]  boyut=1026, tarih=2026.11.16, flag_full=10, flag_ad=10
+VWDFPKGDUF.xlsx                                  [Belgeler]  boyut=1026, tarih=2026.11.16, flag_full=10, flag_ad=10
+WSHEJMDVQC.mp3                                   [Belgeler]  boyut=1026, tarih=2026.11.16, flag_full=10, flag_ad=10
+
+# --- vm_listE (her 3 klasor, sadece ad, flag=2) ---
+aicueo.txt                                       [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+cleumplblvd.pdf                                  [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+dirawoeeeqer.txt                                 [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+etxdhaottney.txt                                 [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+gsmrtleejk.xlsx                                  [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+hurelemgeoiu.docx                                [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+mecsqea.docx                                     [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+nrdxaoup.docx                                    [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+rmaaesaa.docx                                    [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+ujetnnrc.txt                                     [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+xoraales.xlsx                                    [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+ibiayli.jpg                                      [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+mvugaofwmita.jpg                                 [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+tiardnry.jpg                                     [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+zpcnbornnfn.jpg                                  [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+aaeent.xlsx                                      [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+aatoeled.xlsx                                    [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+adenppiezowr.xlsx                                [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+aeteggdas.docx                                   [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+aggonbileyn.docx                                 [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+anwtecsvxdse.docx                                [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+aqaiaieedim.docx                                 [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+cbsbaiiu.docx                                    [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+ctoacee.docx                                     [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+daiqesaiwm.xlsx                                  [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+doawames.xlsx                                    [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+eddlsmesr.txt                                    [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+edlqsngje.docx                                   [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+ehyreet.docx                                     [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+ejolvonrtra.docx                                 [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+ejornemvnr.xlsx                                  [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+ejyrbiywbo.docx                                  [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+erpaonipgv.docx                                  [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+etevroai.docx                                    [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+etmijy.docx                                      [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+eyoamsie.txt                                     [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+faialnsdo.docx                                   [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+fateeaamil.docx                                  [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+ffmlieenkmrs.xlsx                                [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+fhocui.docx                                      [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+fyedtm.docx                                      [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+fyhaigd.docx                                     [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+gasniufiue.docx                                  [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+gdnmyni.docx                                     [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+gxniiwconb.pdf                                   [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+gytisgraebqg.docx                                [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+ilfrte.docx                                      [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+ioebcew.docx                                     [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+itsounbipn.xlsx                                  [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+iwerdiiayrm.xlsx                                 [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+leoaegieiou.docx                                 [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+liveuwjua.docx                                   [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+mqeueoiaefa.xlsx                                 [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+naiiossieg.xlsx                                  [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+neeitrs.txt                                      [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+njjbafevdeoo.docx                                [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+oejare.txt                                       [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+oekgdoe.docx                                     [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+otgetoeny.xlsx                                   [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+ouinpg.xlsx                                      [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+paisakaedoci.docx                                [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+pdeiezau.docx                                    [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+raenau.xlsx                                      [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+reeeuac.xlsx                                     [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+reeodiao.xlsx                                    [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+rlnisaourtnw.docx                                [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+rpienu.docx                                      [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+rreiiltraif.docx                                 [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+rrsqezfuxu.xlsx                                  [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+rtioin.docx                                      [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+sassosdsr.docx                                   [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+sibptdlsaae.xlsx                                 [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+sjigwoei.docx                                    [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+stvowiuo.xlsx                                    [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+tdaiejooou.xlsx                                  [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+thrdcrinwhgt.xlsx                                [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+tnesfeubtnei.docx                                [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+toltte.docx                                      [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+trftsdopre.docx                                  [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+tzsteivlrnoe.xlsx                                [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+udizltaedc.xlsx                                  [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+uefhia.txt                                       [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+vealngdpoos.docx                                 [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+vgergajrndbg.docx                                [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+vrejdna.docx                                     [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+xakgoegnntir.xlsx                                [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+zdntai.docx                                      [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+zetaaetwfe.docx                                  [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+0s3c3730n6.txt                                   [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+1zbxtxqm4.mp4                                    [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+6uyymrj3u72.html                                 [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+adkk0pr6r7.psd                                   [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+b3hzwqix.jpg                                     [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+bd5zms4dm.zip                                    [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+bkzsyjyf.pptx                                    [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+ekxp2qu7v.dll                                    [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+evbd8kjsvr.xlsx                                  [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+jxxo75az.mp3                                     [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+lgcrn4qp.txt                                     [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+mb4gcnvt5qv.dll                                  [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+mbfevxmkq.mp4                                    [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+phrw2zsfyd.docx                                  [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+qlnaip032k.png                                   [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+rm9g6qx74.wav                                    [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+rnxorzee5.dll                                    [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+tfa1senekg.xlsx                                  [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+tg5y9n23x.log                                    [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+u1ixdwff.wav                                     [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+uxjgfe6bvf.exe                                   [Masaustu|Indirilenler|Belgeler]  flag_full=0, flag_ad=2
+
+# --- vm_scan_desktop_files (Masaustu VEYA Belgeler, her biri 3 flag) ---
+Bob's Burgers fanart.mp4
+Daily Affirmations.csv
+definitely not passwords.pdf
+desktop.ini
+Home Inventory.mp3
+list of words I can't spell.doc
+Meal Prep Menu.mp4
+my stand-up comedy routine (WIP).png
+New Year's Resolutions.vbs
+Party Planning Checklist.html
+Personal Goals.mp3
+Personal Values Statement.csv
+pet rock collection catalog.vbs
+potential band names.mp4
+songs to sing in the shower.doc
+test-builder-d3f52760.exe
+time machine blueprints.mp4
+untitled unfinished project.pdf
+vacation photos (expectations vs reality).png
+Book Club Reading List.jpg
+excuses for being late.png
+Family Tree Research.mp4
+guide to interpretive dance.doc
+life hacks that actually work.mp3
+Life Lessons Learned.doc
+Meal Prep Menu.doc
+Medical History.csv
+memes to send grandma.png
+novel outline (chapter 1 of 50).doc
+Personal Time Capsule.jpg
+potential band names.html
+TikTok dance practice.html
+
+# --- Documents\Database1.accdb (10 flag, ayrica da taranir) ---
+Database1.accdb
+
+# --- vm_scan_desktop_txt kurallari ---
+Masaustu\my.txt (8 flag)
+Masaustu\*.txt/*.pdf/*.docx, taban ad > 6 karakter (ilk 4 tanesi, her biri 3 flag)
+
+# --- vm_scan_droot: D:\ kokunde klasor kalibi ---
+D:\ + 12 karakter: 8 BUYUK harf + 4 rakam (10 flag)
+
+# --- sec_sandbox_detected ek ---
+Hardware breakpoint (Dr0-Dr3) aktif -> 1
+wine_get_version (ntdll) -> 1
